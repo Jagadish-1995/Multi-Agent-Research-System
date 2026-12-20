@@ -10,7 +10,7 @@ from dotenv import load_dotenv
 load_dotenv()
 
 #Model Setup
-llm = ChatGroq(model = 'openai/gpt-oss-20b' , temperature=0)
+llm = ChatGroq(model = 'qwen/qwen3.8-27b' , temperature=0)
 
 
 #1st Agent Setup
